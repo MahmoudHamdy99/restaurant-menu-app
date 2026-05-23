@@ -1,0 +1,180 @@
+{
+    "menu": [
+        {
+            "id": 1,
+            "name": "Burger",
+            "price": 5.99,
+            "category": "food",
+            "description": "A delicious beef burger with lettuce, tomato, and cheese.",
+            "image": "img/download (3).jpeg"
+        },
+        {
+            "id": 2,
+            "name": "Pizza",
+            "price": 8.99,
+            "category": "food",
+            "description": "A classic margherita pizza with fresh basil and mozzarella.",
+            "image": "img/download.jpeg"
+        },
+        {
+            "id": 3,
+            "name": "Salad",
+            "price": 4.99,
+            "category": "food",
+            "description": "A healthy mixed green salad with your choice of dressing.",
+            "image": "img/salad.jpeg"
+        },
+        {
+            "id": 4,
+            "name": "Pasta",
+            "price": 7.99,
+            "category": "food",
+            "description": "Penne pasta in a rich tomato sauce with parmesan cheese.",
+            "image": "img/Creamy Chicken Garlic Parmesan Pasta.jpeg"
+        },
+        {
+            "id": 5,
+            "name": "Sushi",
+            "price": 12.99,
+            "category": "food",
+            "description": "Fresh sushi rolls with a variety of fillings and toppings.",
+            "image": "img/California Crunch Roll Sushi.jpeg"
+        },
+        {
+            "id": 6,
+            "name": "Ice Cream",
+            "price": 3.99,
+            "category": "desserts",
+            "description": "Creamy vanilla ice cream with your choice of toppings.",
+            "image": "img/ice cream.jpeg"
+        },
+        {
+            "id": 7,
+            "name": "Coffee",
+            "price": 2.99,
+            "category": "drinks",
+            "description": "Freshly brewed coffee with a rich aroma and flavor.",
+            "image": "img/Cappuccino.jpeg"
+        },
+        {
+            "id": 8,
+            "name": "Tea",
+            "price": 2.49,
+            "category": "drinks",
+            "description": "A soothing cup of tea with a variety of flavors to choose from.",
+            "image": "img/tea.jpeg"
+        },
+        {
+            "id": 9,
+            "name": "Smoothie",
+            "price": 4.49,
+            "category": "drinks",
+            "description": "A refreshing fruit smoothie made with fresh ingredients.",
+            "image": "img/Smoothie .jpeg"
+        },
+        {
+            "id": 10,
+            "name": "Fries",
+            "price": 2.99,
+            "category": "food",
+            "description": "Crispy golden fries served with ketchup or your favorite dipping sauce.",
+            "image": "img/Fries.jpeg"
+        },
+        {
+            "id": 11,
+            "name": "Wrap",
+            "price": 6.49,
+            "category": "food",
+            "description": "A tasty wrap filled with grilled chicken, veggies, and a flavorful sauce.",
+            "image": "img/Wrap.jpeg"
+        },
+        {
+            "id": 12,
+            "name": "Taco",
+            "price": 3.99,
+            "category": "food",
+            "description": "A soft taco filled with seasoned beef, lettuce, cheese, and salsa.",
+            "image": "img/Taco.jpeg"
+        },
+        {
+            "id": 13,
+            "name": "Donut",
+            "price": 1.99,
+            "category": "desserts",
+            "description": "A sweet glazed donut, perfect for a quick treat.",
+            "image": "img/Donut.jpeg"
+        },
+        {
+            "id": 14,
+            "name": "Muffin",
+            "price": 2.49,
+            "category": "desserts",
+            "description": "A freshly baked blueberry muffin, soft and moist.",
+            "image": "img/Muffin.jpeg"
+        },
+        {
+            "id": 15,
+            "name": "Bagel",
+            "price": 1.49,
+            "category": "food",
+            "description": "A warm bagel with cream cheese, perfect for breakfast.",
+            "image": "img/Bagel.jpeg"
+        },
+        {
+            "id": 16,
+            "name": "Hot Dog",
+            "price": 3.49,
+            "category": "food",
+            "description": "A classic hot dog topped with mustard, ketchup, and relish.",
+            "image": "img/Hot Dog.jpeg"
+        },
+        {
+            "id": 17,
+            "name": "Chicken Wings",
+            "price": 7.99,
+            "category": "food",
+            "description": "Spicy chicken wings served with celery and blue cheese dressing.",
+            "image": "img/Sweet and Spicy Chicken Wings.jpeg"
+        },
+        {
+            "id": 18,
+            "name": "Fish and Chips",
+            "price": 9.99,
+            "category": "food",
+            "description": "Crispy battered fish served with golden fries and tartar sauce.",
+            "image": "img/American Dishes.jpeg"
+        },
+        {
+            "id": 19,
+            "name": "Steak",
+            "price": 14.99,
+            "category": "food",
+            "description": "A juicy grilled steak cooked to your liking.",
+            "image": "img/steak.jpeg"
+        },
+        {
+            "id": 20,
+            "name": "Lemonade",
+            "price": 2.99,
+            "category": "drinks",
+            "description": "A refreshing glass of homemade lemonade.",
+            "image": "img/Lemonade.jpeg"
+        },
+        {
+            "id": 21,
+            "name": "Chocolate Cake",
+            "price": 4.99,
+            "category": "desserts",
+            "description": "A rich and moist chocolate cake topped with creamy frosting.",
+            "image": "img/Chocolate Cake.jpeg"
+        },
+        {
+            "id": 22,
+            "name": "Cheesecake",
+            "price": 5.49,
+            "category": "desserts",
+            "description": "A classic cheesecake with a graham cracker crust and strawberry topping.",
+            "image": "img/Oreo Cheesecake.jpeg"
+        }
+    ]
+}
